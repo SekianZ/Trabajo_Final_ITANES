@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@id/splashFragment">
+
+    <!-- Splash -->
+    <fragment
+        android:id="@+id/splashFragment"
+        android:name="com.sensati.itanes.ui.splash.SplashFragment"
+        android:label="Splash">
+        <action
+            android:id="@+id/action_splash_to_login"
+            app:destination="@id/loginFragment"
+            app:popUpTo="@id/splashFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <!-- Login -->
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.sensati.itanes.ui.login.LoginFragment"
+        android:label="Login">
+        <action
+            android:id="@+id/action_login_to_inicio"
+            app:destination="@id/inicioFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <!-- Inicio -->
+    <fragment
+        android:id="@+id/inicioFragment"
+        android:name="com.sensati.itanes.ui.inicio.InicioFragment"
+        android:label="Inicio" />
+
+    <!-- Recorridos -->
+    <fragment
+        android:id="@+id/recorridosFragment"
+        android:name="com.sensati.itanes.ui.recorridos.RecorridosFragment"
+        android:label="Recorridos" />
+
+    <!-- Favoritos -->
+    <fragment
+        android:id="@+id/favoritosFragment"
+        android:name="com.sensati.itanes.ui.favoritos.FavoritosFragment"
+        android:label="Favoritos" />
+
+    <!-- Mapa -->
+    <fragment
+        android:id="@+id/mapaFragment"
+        android:name="com.sensati.itanes.ui.mapa.MapaFragment"
+        android:label="Mapa" />
+
+    <!-- Configuración -->
+    <fragment
+        android:id="@+id/configuracionFragment"
+        android:name="com.sensati.itanes.ui.configuracion.ConfiguracionFragment"
+        android:label="Configuración" />
+
+    <!-- Acerca -->
+    <fragment
+        android:id="@+id/acercaFragment"
+        android:name="com.sensati.itanes.ui.acerca.AcercaFragment"
+        android:label="Acerca de" />
+
+</navigation>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Cambiar de AppCompat a MaterialComponents -->
+    <style name="Theme.Itanes_Movil" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="android:fontFamily">@font/work_sans</item>
+        <item name="colorPrimary">#3A939E</item>
+        <item name="colorPrimaryDark">#2A7279</item>
+        <item name="colorAccent">#3A939E</item>
+        <item name="android:statusBarColor">#3A939E</item>
+    </style>
+
+    <!-- Estilos de texto siguen igual... -->
+    <style name="TextAppearance.Itanes.WorkSans" parent="TextAppearance.AppCompat.Body1">
+        <item name="fontFamily">@font/work_sans</item>
+    </style>
+
+    <style name="TextAppearance.Itanes.WorkSans.Headline" parent="TextAppearance.Itanes.WorkSans">
+        <item name="fontFamily">@font/work_sans_bold</item>
+        <item name="android:textSize">24sp</item>
+    </style>
+
+    <style name="TextAppearance.Itanes.WorkSans.Title" parent="TextAppearance.Itanes.WorkSans">
+        <item name="fontFamily">@font/work_sans_semibold</item>
+        <item name="android:textSize">20sp</item>
+    </style>
+
+    <style name="TextAppearance.Itanes.WorkSans.Body" parent="TextAppearance.Itanes.WorkSans">
+        <item name="fontFamily">@font/work_sans_regular</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <style name="TextAppearance.Itanes.WorkSans.Caption" parent="TextAppearance.Itanes.WorkSans">
+        <item name="fontFamily">@font/work_sans_regular</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+</resources>
